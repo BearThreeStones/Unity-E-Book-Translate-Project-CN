@@ -1,0 +1,3320 @@
+{
+  "unique": {
+    "2379": {
+      "filename": "image1.jpeg",
+      "width": 1700,
+      "height": 957,
+      "ext": "jpeg",
+      "first_page": 1
+    },
+    "2150": {
+      "filename": "image2.jpeg",
+      "width": 1700,
+      "height": 2200,
+      "ext": "jpeg",
+      "first_page": 6
+    },
+    "233": {
+      "filename": "image3.jpeg",
+      "width": 1708,
+      "height": 1043,
+      "ext": "jpeg",
+      "first_page": 7
+    },
+    "260": {
+      "filename": "image4.jpeg",
+      "width": 670,
+      "height": 368,
+      "ext": "jpeg",
+      "first_page": 10
+    },
+    "275": {
+      "filename": "image5.jpeg",
+      "width": 1674,
+      "height": 995,
+      "ext": "jpeg",
+      "first_page": 11
+    },
+    "289": {
+      "filename": "image6.jpeg",
+      "width": 1700,
+      "height": 975,
+      "ext": "jpeg",
+      "first_page": 12
+    },
+    "301": {
+      "filename": "image7.jpeg",
+      "width": 951,
+      "height": 546,
+      "ext": "jpeg",
+      "first_page": 13
+    },
+    "303": {
+      "filename": "image8.jpeg",
+      "width": 852,
+      "height": 473,
+      "ext": "jpeg",
+      "first_page": 13
+    },
+    "321": {
+      "filename": "image9.jpeg",
+      "width": 952,
+      "height": 473,
+      "ext": "jpeg",
+      "first_page": 14
+    },
+    "351": {
+      "filename": "image10.jpeg",
+      "width": 1707,
+      "height": 1043,
+      "ext": "jpeg",
+      "first_page": 17
+    },
+    "355": {
+      "filename": "image11.jpeg",
+      "width": 1626,
+      "height": 470,
+      "ext": "jpeg",
+      "first_page": 17
+    },
+    "374": {
+      "filename": "image12.jpeg",
+      "width": 1453,
+      "height": 688,
+      "ext": "jpeg",
+      "first_page": 18
+    },
+    "394": {
+      "filename": "image13.jpeg",
+      "width": 1706,
+      "height": 487,
+      "ext": "jpeg",
+      "first_page": 19
+    },
+    "396": {
+      "filename": "image14.jpeg",
+      "width": 1458,
+      "height": 873,
+      "ext": "jpeg",
+      "first_page": 19
+    },
+    "411": {
+      "filename": "image15.jpeg",
+      "width": 1463,
+      "height": 975,
+      "ext": "jpeg",
+      "first_page": 20
+    },
+    "433": {
+      "filename": "image16.jpeg",
+      "width": 1459,
+      "height": 1239,
+      "ext": "jpeg",
+      "first_page": 21
+    },
+    "453": {
+      "filename": "image17.jpeg",
+      "width": 952,
+      "height": 542,
+      "ext": "jpeg",
+      "first_page": 22
+    },
+    "455": {
+      "filename": "image18.jpeg",
+      "width": 952,
+      "height": 542,
+      "ext": "jpeg",
+      "first_page": 22
+    },
+    "468": {
+      "filename": "image19.jpeg",
+      "width": 955,
+      "height": 687,
+      "ext": "jpeg",
+      "first_page": 23
+    },
+    "470": {
+      "filename": "image20.jpeg",
+      "width": 952,
+      "height": 542,
+      "ext": "jpeg",
+      "first_page": 23
+    },
+    "500": {
+      "filename": "image21.jpeg",
+      "width": 1453,
+      "height": 903,
+      "ext": "jpeg",
+      "first_page": 24
+    },
+    "528": {
+      "filename": "image22.jpeg",
+      "width": 1453,
+      "height": 797,
+      "ext": "jpeg",
+      "first_page": 25
+    },
+    "538": {
+      "filename": "image23.jpeg",
+      "width": 952,
+      "height": 542,
+      "ext": "jpeg",
+      "first_page": 26
+    },
+    "540": {
+      "filename": "image24.jpeg",
+      "width": 952,
+      "height": 506,
+      "ext": "jpeg",
+      "first_page": 26
+    },
+    "563": {
+      "filename": "image25.jpeg",
+      "width": 471,
+      "height": 331,
+      "ext": "jpeg",
+      "first_page": 27
+    },
+    "565": {
+      "filename": "image26.jpeg",
+      "width": 474,
+      "height": 326,
+      "ext": "jpeg",
+      "first_page": 27
+    },
+    "567": {
+      "filename": "image27.jpeg",
+      "width": 937,
+      "height": 542,
+      "ext": "jpeg",
+      "first_page": 27
+    },
+    "593": {
+      "filename": "image28.jpeg",
+      "width": 964,
+      "height": 360,
+      "ext": "jpeg",
+      "first_page": 28
+    },
+    "608": {
+      "filename": "image29.jpeg",
+      "width": 1459,
+      "height": 362,
+      "ext": "jpeg",
+      "first_page": 29
+    },
+    "626": {
+      "filename": "image30.jpeg",
+      "width": 1455,
+      "height": 584,
+      "ext": "jpeg",
+      "first_page": 30
+    },
+    "644": {
+      "filename": "image31.jpeg",
+      "width": 1453,
+      "height": 437,
+      "ext": "jpeg",
+      "first_page": 32
+    },
+    "657": {
+      "filename": "image32.jpeg",
+      "width": 952,
+      "height": 690,
+      "ext": "jpeg",
+      "first_page": 33
+    },
+    "671": {
+      "filename": "image33.jpeg",
+      "width": 952,
+      "height": 294,
+      "ext": "jpeg",
+      "first_page": 34
+    },
+    "673": {
+      "filename": "image34.jpeg",
+      "width": 904,
+      "height": 447,
+      "ext": "jpeg",
+      "first_page": 34
+    },
+    "684": {
+      "filename": "image35.jpeg",
+      "width": 1707,
+      "height": 814,
+      "ext": "jpeg",
+      "first_page": 35
+    },
+    "698": {
+      "filename": "image36.jpeg",
+      "width": 429,
+      "height": 556,
+      "ext": "jpeg",
+      "first_page": 36
+    },
+    "710": {
+      "filename": "image37.jpeg",
+      "width": 859,
+      "height": 1072,
+      "ext": "jpeg",
+      "first_page": 37
+    },
+    "720": {
+      "filename": "image38.jpeg",
+      "width": 669,
+      "height": 688,
+      "ext": "jpeg",
+      "first_page": 38
+    },
+    "732": {
+      "filename": "image39.jpeg",
+      "width": 1459,
+      "height": 765,
+      "ext": "jpeg",
+      "first_page": 39
+    },
+    "746": {
+      "filename": "image40.jpeg",
+      "width": 952,
+      "height": 654,
+      "ext": "jpeg",
+      "first_page": 40
+    },
+    "747": {
+      "filename": "image41.jpeg",
+      "width": 952,
+      "height": 470,
+      "ext": "jpeg",
+      "first_page": 40
+    },
+    "759": {
+      "filename": "image42.jpeg",
+      "width": 959,
+      "height": 545,
+      "ext": "jpeg",
+      "first_page": 41
+    },
+    "761": {
+      "filename": "image43.jpeg",
+      "width": 958,
+      "height": 648,
+      "ext": "jpeg",
+      "first_page": 41
+    },
+    "772": {
+      "filename": "image44.jpeg",
+      "width": 616,
+      "height": 680,
+      "ext": "jpeg",
+      "first_page": 42
+    },
+    "783": {
+      "filename": "image45.jpeg",
+      "width": 502,
+      "height": 560,
+      "ext": "jpeg",
+      "first_page": 43
+    },
+    "795": {
+      "filename": "image46.jpeg",
+      "width": 952,
+      "height": 473,
+      "ext": "jpeg",
+      "first_page": 44
+    },
+    "809": {
+      "filename": "image47.jpeg",
+      "width": 534,
+      "height": 399,
+      "ext": "jpeg",
+      "first_page": 45
+    },
+    "811": {
+      "filename": "image48.jpeg",
+      "width": 534,
+      "height": 401,
+      "ext": "jpeg",
+      "first_page": 45
+    },
+    "829": {
+      "filename": "image49.jpeg",
+      "width": 885,
+      "height": 364,
+      "ext": "jpeg",
+      "first_page": 46
+    },
+    "827": {
+      "filename": "image50.jpeg",
+      "width": 573,
+      "height": 473,
+      "ext": "jpeg",
+      "first_page": 46
+    },
+    "847": {
+      "filename": "image51.jpeg",
+      "width": 887,
+      "height": 527,
+      "ext": "jpeg",
+      "first_page": 47
+    },
+    "867": {
+      "filename": "image52.jpeg",
+      "width": 906,
+      "height": 209,
+      "ext": "jpeg",
+      "first_page": 48
+    },
+    "886": {
+      "filename": "image53.jpeg",
+      "width": 958,
+      "height": 621,
+      "ext": "jpeg",
+      "first_page": 49
+    },
+    "888": {
+      "filename": "image54.jpeg",
+      "width": 1217,
+      "height": 679,
+      "ext": "jpeg",
+      "first_page": 49
+    },
+    "904": {
+      "filename": "image55.jpeg",
+      "width": 1453,
+      "height": 1015,
+      "ext": "jpeg",
+      "first_page": 50
+    },
+    "920": {
+      "filename": "image56.jpeg",
+      "width": 693,
+      "height": 1081,
+      "ext": "jpeg",
+      "first_page": 51
+    },
+    "934": {
+      "filename": "image57.jpeg",
+      "width": 875,
+      "height": 701,
+      "ext": "jpeg",
+      "first_page": 52
+    },
+    "952": {
+      "filename": "image58.jpeg",
+      "width": 1707,
+      "height": 864,
+      "ext": "jpeg",
+      "first_page": 54
+    },
+    "954": {
+      "filename": "image59.jpeg",
+      "width": 952,
+      "height": 222,
+      "ext": "jpeg",
+      "first_page": 54
+    },
+    "968": {
+      "filename": "image60.jpeg",
+      "width": 1707,
+      "height": 333,
+      "ext": "jpeg",
+      "first_page": 55
+    },
+    "990": {
+      "filename": "image61.jpeg",
+      "width": 955,
+      "height": 578,
+      "ext": "jpeg",
+      "first_page": 56
+    },
+    "992": {
+      "filename": "image62.jpeg",
+      "width": 886,
+      "height": 418,
+      "ext": "jpeg",
+      "first_page": 56
+    },
+    "1007": {
+      "filename": "image63.jpeg",
+      "width": 952,
+      "height": 437,
+      "ext": "jpeg",
+      "first_page": 57
+    },
+    "1009": {
+      "filename": "image64.jpeg",
+      "width": 952,
+      "height": 506,
+      "ext": "jpeg",
+      "first_page": 57
+    },
+    "1023": {
+      "filename": "image65.jpeg",
+      "width": 1453,
+      "height": 1048,
+      "ext": "jpeg",
+      "first_page": 58
+    },
+    "1040": {
+      "filename": "image66.jpeg",
+      "width": 904,
+      "height": 346,
+      "ext": "jpeg",
+      "first_page": 59
+    },
+    "1056": {
+      "filename": "image67.jpeg",
+      "width": 958,
+      "height": 434,
+      "ext": "jpeg",
+      "first_page": 60
+    },
+    "1070": {
+      "filename": "image68.jpeg",
+      "width": 732,
+      "height": 365,
+      "ext": "jpeg",
+      "first_page": 61
+    },
+    "1068": {
+      "filename": "image69.jpeg",
+      "width": 825,
+      "height": 470,
+      "ext": "jpeg",
+      "first_page": 61
+    },
+    "1088": {
+      "filename": "image70.jpeg",
+      "width": 952,
+      "height": 292,
+      "ext": "jpeg",
+      "first_page": 62
+    },
+    "1086": {
+      "filename": "image71.png",
+      "width": 874,
+      "height": 428,
+      "ext": "png",
+      "first_page": 62
+    },
+    "1100": {
+      "filename": "image72.jpeg",
+      "width": 1453,
+      "height": 434,
+      "ext": "jpeg",
+      "first_page": 63
+    },
+    "1114": {
+      "filename": "image73.jpeg",
+      "width": 496,
+      "height": 795,
+      "ext": "jpeg",
+      "first_page": 64
+    },
+    "1127": {
+      "filename": "image74.jpeg",
+      "width": 958,
+      "height": 548,
+      "ext": "jpeg",
+      "first_page": 65
+    },
+    "1139": {
+      "filename": "image75.jpeg",
+      "width": 952,
+      "height": 582,
+      "ext": "jpeg",
+      "first_page": 66
+    },
+    "1141": {
+      "filename": "image76.jpeg",
+      "width": 952,
+      "height": 292,
+      "ext": "jpeg",
+      "first_page": 66
+    },
+    "1158": {
+      "filename": "image77.jpeg",
+      "width": 952,
+      "height": 325,
+      "ext": "jpeg",
+      "first_page": 67
+    },
+    "1177": {
+      "filename": "image78.jpeg",
+      "width": 952,
+      "height": 482,
+      "ext": "jpeg",
+      "first_page": 68
+    },
+    "1193": {
+      "filename": "image79.jpeg",
+      "width": 952,
+      "height": 726,
+      "ext": "jpeg",
+      "first_page": 69
+    },
+    "1195": {
+      "filename": "image80.png",
+      "width": 778,
+      "height": 318,
+      "ext": "png",
+      "first_page": 69
+    },
+    "1207": {
+      "filename": "image81.jpeg",
+      "width": 810,
+      "height": 449,
+      "ext": "jpeg",
+      "first_page": 70
+    },
+    "1209": {
+      "filename": "image82.jpeg",
+      "width": 518,
+      "height": 643,
+      "ext": "jpeg",
+      "first_page": 70
+    },
+    "1228": {
+      "filename": "image83.jpeg",
+      "width": 351,
+      "height": 461,
+      "ext": "jpeg",
+      "first_page": 71
+    },
+    "1230": {
+      "filename": "image84.jpeg",
+      "width": 360,
+      "height": 470,
+      "ext": "jpeg",
+      "first_page": 71
+    },
+    "1249": {
+      "filename": "image85.jpeg",
+      "width": 1706,
+      "height": 939,
+      "ext": "jpeg",
+      "first_page": 73
+    },
+    "1267": {
+      "filename": "image86.jpeg",
+      "width": 952,
+      "height": 182,
+      "ext": "jpeg",
+      "first_page": 74
+    },
+    "1285": {
+      "filename": "image87.jpeg",
+      "width": 952,
+      "height": 545,
+      "ext": "jpeg",
+      "first_page": 75
+    },
+    "1302": {
+      "filename": "image88.png",
+      "width": 600,
+      "height": 321,
+      "ext": "png",
+      "first_page": 76
+    },
+    "1304": {
+      "filename": "image89.jpeg",
+      "width": 955,
+      "height": 289,
+      "ext": "jpeg",
+      "first_page": 76
+    },
+    "1323": {
+      "filename": "image90.jpeg",
+      "width": 889,
+      "height": 506,
+      "ext": "jpeg",
+      "first_page": 77
+    },
+    "1327": {
+      "filename": "image91.jpeg",
+      "width": 803,
+      "height": 367,
+      "ext": "jpeg",
+      "first_page": 77
+    },
+    "1343": {
+      "filename": "image92.jpeg",
+      "width": 1455,
+      "height": 401,
+      "ext": "jpeg",
+      "first_page": 78
+    },
+    "1356": {
+      "filename": "image93.jpeg",
+      "width": 952,
+      "height": 509,
+      "ext": "jpeg",
+      "first_page": 79
+    },
+    "1368": {
+      "filename": "image94.png",
+      "width": 467,
+      "height": 172,
+      "ext": "png",
+      "first_page": 80
+    },
+    "1370": {
+      "filename": "image95.jpeg",
+      "width": 955,
+      "height": 434,
+      "ext": "jpeg",
+      "first_page": 80
+    },
+    "1381": {
+      "filename": "image96.jpeg",
+      "width": 1707,
+      "height": 473,
+      "ext": "jpeg",
+      "first_page": 81
+    },
+    "1392": {
+      "filename": "image97.jpeg",
+      "width": 1194,
+      "height": 618,
+      "ext": "jpeg",
+      "first_page": 82
+    },
+    "1403": {
+      "filename": "image98.jpeg",
+      "width": 958,
+      "height": 437,
+      "ext": "jpeg",
+      "first_page": 83
+    },
+    "1407": {
+      "filename": "image99.jpeg",
+      "width": 608,
+      "height": 494,
+      "ext": "jpeg",
+      "first_page": 83
+    },
+    "1420": {
+      "filename": "image100.jpeg",
+      "width": 952,
+      "height": 542,
+      "ext": "jpeg",
+      "first_page": 84
+    },
+    "1432": {
+      "filename": "image101.jpeg",
+      "width": 952,
+      "height": 454,
+      "ext": "jpeg",
+      "first_page": 85
+    },
+    "1449": {
+      "filename": "image102.jpeg",
+      "width": 789,
+      "height": 506,
+      "ext": "jpeg",
+      "first_page": 86
+    },
+    "1459": {
+      "filename": "image103.jpeg",
+      "width": 1707,
+      "height": 2204,
+      "ext": "jpeg",
+      "first_page": 87
+    },
+    "1467": {
+      "filename": "image104.jpeg",
+      "width": 1707,
+      "height": 969,
+      "ext": "jpeg",
+      "first_page": 88
+    },
+    "1478": {
+      "filename": "image105.jpeg",
+      "width": 1453,
+      "height": 648,
+      "ext": "jpeg",
+      "first_page": 89
+    },
+    "1480": {
+      "filename": "image106.jpeg",
+      "width": 895,
+      "height": 329,
+      "ext": "jpeg",
+      "first_page": 89
+    },
+    "1492": {
+      "filename": "image107.jpeg",
+      "width": 594,
+      "height": 340,
+      "ext": "jpeg",
+      "first_page": 90
+    },
+    "1505": {
+      "filename": "image108.jpeg",
+      "width": 952,
+      "height": 362,
+      "ext": "jpeg",
+      "first_page": 91
+    },
+    "1518": {
+      "filename": "image109.jpeg",
+      "width": 726,
+      "height": 150,
+      "ext": "jpeg",
+      "first_page": 92
+    },
+    "1522": {
+      "filename": "image110.jpeg",
+      "width": 623,
+      "height": 687,
+      "ext": "jpeg",
+      "first_page": 92
+    },
+    "1537": {
+      "filename": "image111.jpeg",
+      "width": 958,
+      "height": 362,
+      "ext": "jpeg",
+      "first_page": 93
+    },
+    "1541": {
+      "filename": "image112.jpeg",
+      "width": 594,
+      "height": 434,
+      "ext": "jpeg",
+      "first_page": 93
+    },
+    "1554": {
+      "filename": "image113.jpeg",
+      "width": 712,
+      "height": 294,
+      "ext": "jpeg",
+      "first_page": 94
+    },
+    "1565": {
+      "filename": "image114.jpeg",
+      "width": 952,
+      "height": 437,
+      "ext": "jpeg",
+      "first_page": 95
+    },
+    "1567": {
+      "filename": "image115.jpeg",
+      "width": 952,
+      "height": 473,
+      "ext": "jpeg",
+      "first_page": 95
+    },
+    "1571": {
+      "filename": "image116.jpeg",
+      "width": 601,
+      "height": 256,
+      "ext": "jpeg",
+      "first_page": 95
+    },
+    "1585": {
+      "filename": "image117.png",
+      "width": 616,
+      "height": 98,
+      "ext": "png",
+      "first_page": 96
+    },
+    "1600": {
+      "filename": "image118.jpeg",
+      "width": 359,
+      "height": 470,
+      "ext": "jpeg",
+      "first_page": 97
+    },
+    "1615": {
+      "filename": "image119.jpeg",
+      "width": 601,
+      "height": 787,
+      "ext": "jpeg",
+      "first_page": 98
+    },
+    "1628": {
+      "filename": "image120.jpeg",
+      "width": 952,
+      "height": 363,
+      "ext": "jpeg",
+      "first_page": 99
+    },
+    "1632": {
+      "filename": "image121.jpeg",
+      "width": 954,
+      "height": 726,
+      "ext": "jpeg",
+      "first_page": 99
+    },
+    "1665": {
+      "filename": "image122.jpeg",
+      "width": 952,
+      "height": 401,
+      "ext": "jpeg",
+      "first_page": 101
+    },
+    "1667": {
+      "filename": "image123.jpeg",
+      "width": 597,
+      "height": 726,
+      "ext": "jpeg",
+      "first_page": 101
+    },
+    "1678": {
+      "filename": "image124.jpeg",
+      "width": 958,
+      "height": 542,
+      "ext": "jpeg",
+      "first_page": 102
+    },
+    "1680": {
+      "filename": "image125.jpeg",
+      "width": 952,
+      "height": 581,
+      "ext": "jpeg",
+      "first_page": 102
+    },
+    "1694": {
+      "filename": "image126.jpeg",
+      "width": 824,
+      "height": 597,
+      "ext": "jpeg",
+      "first_page": 103
+    },
+    "1712": {
+      "filename": "image127.png",
+      "width": 392,
+      "height": 362,
+      "ext": "png",
+      "first_page": 105
+    },
+    "1725": {
+      "filename": "image128.jpeg",
+      "width": 639,
+      "height": 380,
+      "ext": "jpeg",
+      "first_page": 106
+    },
+    "1727": {
+      "filename": "image129.jpeg",
+      "width": 952,
+      "height": 690,
+      "ext": "jpeg",
+      "first_page": 106
+    },
+    "1741": {
+      "filename": "image130.jpeg",
+      "width": 756,
+      "height": 1227,
+      "ext": "jpeg",
+      "first_page": 107
+    },
+    "1756": {
+      "filename": "image131.jpeg",
+      "width": 601,
+      "height": 617,
+      "ext": "jpeg",
+      "first_page": 108
+    },
+    "1758": {
+      "filename": "image132.png",
+      "width": 958,
+      "height": 541,
+      "ext": "png",
+      "first_page": 108
+    },
+    "1773": {
+      "filename": "image133.jpeg",
+      "width": 952,
+      "height": 142,
+      "ext": "jpeg",
+      "first_page": 109
+    },
+    "1790": {
+      "filename": "image134.jpeg",
+      "width": 952,
+      "height": 436,
+      "ext": "jpeg",
+      "first_page": 110
+    },
+    "1806": {
+      "filename": "image135.jpeg",
+      "width": 952,
+      "height": 231,
+      "ext": "jpeg",
+      "first_page": 111
+    },
+    "1808": {
+      "filename": "image136.jpeg",
+      "width": 955,
+      "height": 398,
+      "ext": "jpeg",
+      "first_page": 111
+    },
+    "1823": {
+      "filename": "image137.jpeg",
+      "width": 952,
+      "height": 358,
+      "ext": "jpeg",
+      "first_page": 112
+    },
+    "1837": {
+      "filename": "image138.jpeg",
+      "width": 958,
+      "height": 362,
+      "ext": "jpeg",
+      "first_page": 113
+    },
+    "1852": {
+      "filename": "image139.jpeg",
+      "width": 1703,
+      "height": 941,
+      "ext": "jpeg",
+      "first_page": 115
+    },
+    "1864": {
+      "filename": "image140.jpeg",
+      "width": 959,
+      "height": 542,
+      "ext": "jpeg",
+      "first_page": 116
+    },
+    "1866": {
+      "filename": "image141.jpeg",
+      "width": 958,
+      "height": 542,
+      "ext": "jpeg",
+      "first_page": 116
+    },
+    "1881": {
+      "filename": "image142.jpeg",
+      "width": 952,
+      "height": 542,
+      "ext": "jpeg",
+      "first_page": 117
+    },
+    "1877": {
+      "filename": "image143.jpeg",
+      "width": 910,
+      "height": 211,
+      "ext": "jpeg",
+      "first_page": 117
+    },
+    "1879": {
+      "filename": "image144.jpeg",
+      "width": 888,
+      "height": 292,
+      "ext": "jpeg",
+      "first_page": 117
+    },
+    "1893": {
+      "filename": "image145.jpeg",
+      "width": 531,
+      "height": 717,
+      "ext": "jpeg",
+      "first_page": 118
+    },
+    "1905": {
+      "filename": "image146.jpeg",
+      "width": 952,
+      "height": 581,
+      "ext": "jpeg",
+      "first_page": 119
+    },
+    "1907": {
+      "filename": "image147.jpeg",
+      "width": 958,
+      "height": 541,
+      "ext": "jpeg",
+      "first_page": 119
+    },
+    "1919": {
+      "filename": "image148.jpeg",
+      "width": 1459,
+      "height": 477,
+      "ext": "jpeg",
+      "first_page": 120
+    },
+    "1934": {
+      "filename": "image149.jpeg",
+      "width": 958,
+      "height": 368,
+      "ext": "jpeg",
+      "first_page": 121
+    },
+    "1932": {
+      "filename": "image150.jpeg",
+      "width": 958,
+      "height": 542,
+      "ext": "jpeg",
+      "first_page": 121
+    },
+    "1946": {
+      "filename": "image151.jpeg",
+      "width": 958,
+      "height": 542,
+      "ext": "jpeg",
+      "first_page": 122
+    },
+    "1947": {
+      "filename": "image152.jpeg",
+      "width": 492,
+      "height": 434,
+      "ext": "jpeg",
+      "first_page": 122
+    },
+    "1958": {
+      "filename": "image153.jpeg",
+      "width": 959,
+      "height": 332,
+      "ext": "jpeg",
+      "first_page": 123
+    },
+    "1960": {
+      "filename": "image154.jpeg",
+      "width": 958,
+      "height": 344,
+      "ext": "jpeg",
+      "first_page": 123
+    },
+    "1983": {
+      "filename": "image155.jpeg",
+      "width": 958,
+      "height": 542,
+      "ext": "jpeg",
+      "first_page": 125
+    },
+    "1985": {
+      "filename": "image156.jpeg",
+      "width": 952,
+      "height": 437,
+      "ext": "jpeg",
+      "first_page": 125
+    },
+    "1996": {
+      "filename": "image157.jpeg",
+      "width": 895,
+      "height": 506,
+      "ext": "jpeg",
+      "first_page": 126
+    },
+    "1998": {
+      "filename": "image158.jpeg",
+      "width": 952,
+      "height": 363,
+      "ext": "jpeg",
+      "first_page": 126
+    },
+    "2009": {
+      "filename": "image159.jpeg",
+      "width": 958,
+      "height": 1084,
+      "ext": "jpeg",
+      "first_page": 127
+    },
+    "2022": {
+      "filename": "image160.jpeg",
+      "width": 952,
+      "height": 474,
+      "ext": "jpeg",
+      "first_page": 128
+    },
+    "2024": {
+      "filename": "image161.jpeg",
+      "width": 601,
+      "height": 403,
+      "ext": "jpeg",
+      "first_page": 128
+    },
+    "2040": {
+      "filename": "image162.jpeg",
+      "width": 724,
+      "height": 415,
+      "ext": "jpeg",
+      "first_page": 129
+    },
+    "2041": {
+      "filename": "image163.jpeg",
+      "width": 958,
+      "height": 361,
+      "ext": "jpeg",
+      "first_page": 129
+    },
+    "2055": {
+      "filename": "image164.jpeg",
+      "width": 885,
+      "height": 233,
+      "ext": "jpeg",
+      "first_page": 130
+    },
+    "2056": {
+      "filename": "image165.jpeg",
+      "width": 622,
+      "height": 164,
+      "ext": "jpeg",
+      "first_page": 130
+    },
+    "2106": {
+      "filename": "image166.jpeg",
+      "width": 749,
+      "height": 968,
+      "ext": "jpeg",
+      "first_page": 133
+    },
+    "2114": {
+      "filename": "image167.jpeg",
+      "width": 1704,
+      "height": 935,
+      "ext": "jpeg",
+      "first_page": 134
+    },
+    "2124": {
+      "filename": "image168.jpeg",
+      "width": 955,
+      "height": 542,
+      "ext": "jpeg",
+      "first_page": 135
+    },
+    "2135": {
+      "filename": "image169.jpeg",
+      "width": 952,
+      "height": 509,
+      "ext": "jpeg",
+      "first_page": 136
+    },
+    "2136": {
+      "filename": "image170.jpeg",
+      "width": 952,
+      "height": 509,
+      "ext": "jpeg",
+      "first_page": 136
+    }
+  },
+  "occurrences": [
+    {
+      "page": 1,
+      "xref": 2379,
+      "filename": "image1.jpeg",
+      "y0": 104.875,
+      "rect": [
+        0.0,
+        104.875,
+        612.0,
+        449.125
+      ]
+    },
+    {
+      "page": 6,
+      "xref": 2150,
+      "filename": "image2.jpeg",
+      "y0": 0.0,
+      "rect": [
+        0.0,
+        0.0,
+        612.0,
+        791.9999389648438
+      ]
+    },
+    {
+      "page": 7,
+      "xref": 233,
+      "filename": "image3.jpeg",
+      "y0": -0.9085693359375,
+      "rect": [
+        -1.2786065340042114,
+        -0.9085693359375,
+        613.2791748046875,
+        374.5
+      ]
+    },
+    {
+      "page": 9,
+      "xref": 2150,
+      "filename": "image2.jpeg",
+      "y0": 0.0,
+      "rect": [
+        0.0,
+        0.0,
+        612.0,
+        791.9999389648438
+      ]
+    },
+    {
+      "page": 10,
+      "xref": 260,
+      "filename": "image4.jpeg",
+      "y0": 49.5,
+      "rect": [
+        44.625,
+        49.5,
+        567.375,
+        336.6224060058594
+      ]
+    },
+    {
+      "page": 11,
+      "xref": 275,
+      "filename": "image5.jpeg",
+      "y0": 101.5,
+      "rect": [
+        -1.0856586694717407,
+        101.5,
+        613.1019287109375,
+        466.5636901855469
+      ]
+    },
+    {
+      "page": 12,
+      "xref": 289,
+      "filename": "image6.jpeg",
+      "y0": 114.5,
+      "rect": [
+        0.00012209999840706587,
+        114.5,
+        612.0001220703125,
+        465.5
+      ]
+    },
+    {
+      "page": 13,
+      "xref": 301,
+      "filename": "image7.jpeg",
+      "y0": 114.576904296875,
+      "rect": [
+        134.74993896484375,
+        114.576904296875,
+        476.9765319824219,
+        310.77703857421875
+      ]
+    },
+    {
+      "page": 13,
+      "xref": 303,
+      "filename": "image8.jpeg",
+      "y0": 464.4041748046875,
+      "rect": [
+        152.73345947265625,
+        464.4041748046875,
+        459.26654052734375,
+        634.5
+      ]
+    },
+    {
+      "page": 14,
+      "xref": 321,
+      "filename": "image9.jpeg",
+      "y0": 439.5,
+      "rect": [
+        134.75,
+        439.5,
+        477.25,
+        609.6396484375
+      ]
+    },
+    {
+      "page": 16,
+      "xref": 2150,
+      "filename": "image2.jpeg",
+      "y0": 0.0,
+      "rect": [
+        0.0,
+        0.0,
+        612.0,
+        791.9999389648438
+      ]
+    },
+    {
+      "page": 17,
+      "xref": 351,
+      "filename": "image10.jpeg",
+      "y0": 0.0,
+      "rect": [
+        -1.1537315845489502,
+        0.0,
+        613.056396484375,
+        375.4085693359375
+      ]
+    },
+    {
+      "page": 17,
+      "xref": 355,
+      "filename": "image11.jpeg",
+      "y0": 520.5,
+      "rect": [
+        10.37103271484375,
+        520.5,
+        595.5347900390625,
+        689.6060791015625
+      ]
+    },
+    {
+      "page": 18,
+      "xref": 374,
+      "filename": "image12.jpeg",
+      "y0": 231.5,
+      "rect": [
+        44.625,
+        231.5,
+        567.3749389648438,
+        479.10211181640625
+      ]
+    },
+    {
+      "page": 19,
+      "xref": 394,
+      "filename": "image13.jpeg",
+      "y0": 5.248748779296875,
+      "rect": [
+        -1.0169905424118042,
+        5.248748779296875,
+        613.0169677734375,
+        180.551513671875
+      ]
+    },
+    {
+      "page": 19,
+      "xref": 396,
+      "filename": "image14.jpeg",
+      "y0": 373.47674560546875,
+      "rect": [
+        43.60499954223633,
+        373.47674560546875,
+        568.39501953125,
+        687.5474853515625
+      ]
+    },
+    {
+      "page": 20,
+      "xref": 411,
+      "filename": "image15.jpeg",
+      "y0": 127.5,
+      "rect": [
+        43.575836181640625,
+        127.5,
+        570.21435546875,
+        478.3536682128906
+      ]
+    },
+    {
+      "page": 21,
+      "xref": 433,
+      "filename": "image16.jpeg",
+      "y0": 99.0,
+      "rect": [
+        43.36585998535156,
+        99.0,
+        568.387939453125,
+        544.6830444335938
+      ]
+    },
+    {
+      "page": 22,
+      "xref": 453,
+      "filename": "image17.jpeg",
+      "y0": 114.49998474121094,
+      "rect": [
+        134.75,
+        114.49998474121094,
+        477.25,
+        309.4999694824219
+      ]
+    },
+    {
+      "page": 22,
+      "xref": 455,
+      "filename": "image18.jpeg",
+      "y0": 478.5,
+      "rect": [
+        134.75,
+        478.5,
+        477.25,
+        673.5
+      ]
+    },
+    {
+      "page": 23,
+      "xref": 468,
+      "filename": "image19.jpeg",
+      "y0": 101.49998474121094,
+      "rect": [
+        134.752685546875,
+        101.49998474121094,
+        478.2597351074219,
+        348.4999694824219
+      ]
+    },
+    {
+      "page": 23,
+      "xref": 470,
+      "filename": "image20.jpeg",
+      "y0": 439.50006103515625,
+      "rect": [
+        134.75006103515625,
+        439.50006103515625,
+        477.25006103515625,
+        634.5000610351562
+      ]
+    },
+    {
+      "page": 24,
+      "xref": 500,
+      "filename": "image21.jpeg",
+      "y0": 309.5,
+      "rect": [
+        44.625,
+        309.5,
+        567.375,
+        634.5
+      ]
+    },
+    {
+      "page": 25,
+      "xref": 528,
+      "filename": "image22.jpeg",
+      "y0": 218.6199951171875,
+      "rect": [
+        44.625,
+        218.6199951171875,
+        567.375,
+        505.5198974609375
+      ]
+    },
+    {
+      "page": 26,
+      "xref": 538,
+      "filename": "image23.jpeg",
+      "y0": 49.50006103515625,
+      "rect": [
+        134.7498779296875,
+        49.50006103515625,
+        477.2499084472656,
+        244.50006103515625
+      ]
+    },
+    {
+      "page": 26,
+      "xref": 540,
+      "filename": "image24.jpeg",
+      "y0": 491.5,
+      "rect": [
+        134.74996948242188,
+        491.5,
+        477.2499694824219,
+        673.5
+      ]
+    },
+    {
+      "page": 27,
+      "xref": 563,
+      "filename": "image25.jpeg",
+      "y0": 178.4307861328125,
+      "rect": [
+        134.75,
+        178.4307861328125,
+        304.05694580078125,
+        297.5692443847656
+      ]
+    },
+    {
+      "page": 27,
+      "xref": 565,
+      "filename": "image26.jpeg",
+      "y0": 179.5,
+      "rect": [
+        307.95001220703125,
+        179.5,
+        478.25,
+        296.5
+      ]
+    },
+    {
+      "page": 27,
+      "xref": 567,
+      "filename": "image27.jpeg",
+      "y0": 465.5,
+      "rect": [
+        134.74993896484375,
+        465.5,
+        471.7499694824219,
+        660.5
+      ]
+    },
+    {
+      "page": 28,
+      "xref": 593,
+      "filename": "image28.jpeg",
+      "y0": 593.4819946289062,
+      "rect": [
+        130.5,
+        593.4819946289062,
+        477.2500305175781,
+        722.8380126953125
+      ]
+    },
+    {
+      "page": 29,
+      "xref": 608,
+      "filename": "image29.jpeg",
+      "y0": 387.5,
+      "rect": [
+        43.5404052734375,
+        387.5,
+        568.50341796875,
+        517.5
+      ]
+    },
+    {
+      "page": 30,
+      "xref": 626,
+      "filename": "image30.jpeg",
+      "y0": 205.50001525878906,
+      "rect": [
+        43.619911193847656,
+        205.50001525878906,
+        567.375,
+        415.509033203125
+      ]
+    },
+    {
+      "page": 31,
+      "xref": 2150,
+      "filename": "image2.jpeg",
+      "y0": 0.0,
+      "rect": [
+        0.0,
+        0.0,
+        612.0,
+        791.9999389648438
+      ]
+    },
+    {
+      "page": 32,
+      "xref": 644,
+      "filename": "image31.jpeg",
+      "y0": 490.44012451171875,
+      "rect": [
+        44.625,
+        490.44012451171875,
+        567.375,
+        647.5
+      ]
+    },
+    {
+      "page": 33,
+      "xref": 657,
+      "filename": "image32.jpeg",
+      "y0": 205.49998474121094,
+      "rect": [
+        134.75,
+        205.49998474121094,
+        477.2499694824219,
+        453.804443359375
+      ]
+    },
+    {
+      "page": 34,
+      "xref": 671,
+      "filename": "image33.jpeg",
+      "y0": 192.5,
+      "rect": [
+        134.75,
+        192.5,
+        477.2499694824219,
+        298.2223815917969
+      ]
+    },
+    {
+      "page": 34,
+      "xref": 673,
+      "filename": "image34.jpeg",
+      "y0": 478.5,
+      "rect": [
+        134.75001525878906,
+        478.5,
+        477.25,
+        647.8556518554688
+      ]
+    },
+    {
+      "page": 35,
+      "xref": 684,
+      "filename": "image35.jpeg",
+      "y0": 199.7535400390625,
+      "rect": [
+        -1.1171107292175293,
+        199.7535400390625,
+        613.1170654296875,
+        492.6860656738281
+      ]
+    },
+    {
+      "page": 36,
+      "xref": 698,
+      "filename": "image36.jpeg",
+      "y0": 145.5,
+      "rect": [
+        151.608154296875,
+        145.5,
+        306.0,
+        345.30120849609375
+      ]
+    },
+    {
+      "page": 37,
+      "xref": 710,
+      "filename": "image37.jpeg",
+      "y0": 179.5,
+      "rect": [
+        134.74998474121094,
+        179.5,
+        478.51025390625,
+        608.5
+      ]
+    },
+    {
+      "page": 38,
+      "xref": 720,
+      "filename": "image38.jpeg",
+      "y0": 101.5,
+      "rect": [
+        134.75001525878906,
+        101.5,
+        477.25,
+        453.7272033691406
+      ]
+    },
+    {
+      "page": 39,
+      "xref": 732,
+      "filename": "image39.jpeg",
+      "y0": 269.4999694824219,
+      "rect": [
+        43.047584533691406,
+        269.4999694824219,
+        568.13037109375,
+        544.7301025390625
+      ]
+    },
+    {
+      "page": 40,
+      "xref": 746,
+      "filename": "image40.jpeg",
+      "y0": 166.5,
+      "rect": [
+        134.75,
+        166.5,
+        477.2499694824219,
+        401.6833190917969
+      ]
+    },
+    {
+      "page": 40,
+      "xref": 747,
+      "filename": "image41.jpeg",
+      "y0": 544.5,
+      "rect": [
+        134.75,
+        544.5,
+        477.2499694824219,
+        713.5367431640625
+      ]
+    },
+    {
+      "page": 41,
+      "xref": 759,
+      "filename": "image42.jpeg",
+      "y0": 127.5,
+      "rect": [
+        133.564453125,
+        127.5,
+        478.5079650878906,
+        323.6057434082031
+      ]
+    },
+    {
+      "page": 41,
+      "xref": 761,
+      "filename": "image43.jpeg",
+      "y0": 467.5,
+      "rect": [
+        133.51937866210938,
+        467.5,
+        478.0706787109375,
+        700.5870971679688
+      ]
+    },
+    {
+      "page": 42,
+      "xref": 772,
+      "filename": "image44.jpeg",
+      "y0": 192.5,
+      "rect": [
+        134.74998474121094,
+        192.5,
+        477.25,
+        570.5844116210938
+      ]
+    },
+    {
+      "page": 43,
+      "xref": 783,
+      "filename": "image45.jpeg",
+      "y0": 114.5,
+      "rect": [
+        134.75,
+        114.5,
+        351.0625,
+        349.8873291015625
+      ]
+    },
+    {
+      "page": 44,
+      "xref": 795,
+      "filename": "image46.jpeg",
+      "y0": 374.5,
+      "rect": [
+        134.75006103515625,
+        374.5,
+        477.25,
+        544.5
+      ]
+    },
+    {
+      "page": 45,
+      "xref": 809,
+      "filename": "image47.jpeg",
+      "y0": 218.5,
+      "rect": [
+        158.49998474121094,
+        218.5,
+        350.41925048828125,
+        362.1299133300781
+      ]
+    },
+    {
+      "page": 45,
+      "xref": 811,
+      "filename": "image48.jpeg",
+      "y0": 465.5,
+      "rect": [
+        158.99998474121094,
+        465.5,
+        351.0625,
+        609.5953369140625
+      ]
+    },
+    {
+      "page": 46,
+      "xref": 829,
+      "filename": "image49.jpeg",
+      "y0": 88.49998474121094,
+      "rect": [
+        159.0,
+        88.49998474121094,
+        477.25,
+        219.47406005859375
+      ]
+    },
+    {
+      "page": 46,
+      "xref": 827,
+      "filename": "image50.jpeg",
+      "y0": 439.5,
+      "rect": [
+        159.00003051757812,
+        439.5,
+        365.1761474609375,
+        609.5477905273438
+      ]
+    },
+    {
+      "page": 47,
+      "xref": 847,
+      "filename": "image51.jpeg",
+      "y0": 172.99998474121094,
+      "rect": [
+        159.00003051757812,
+        172.99998474121094,
+        478.26470947265625,
+        362.68951416015625
+      ]
+    },
+    {
+      "page": 48,
+      "xref": 867,
+      "filename": "image52.jpeg",
+      "y0": 452.5000305175781,
+      "rect": [
+        134.75,
+        452.5000305175781,
+        477.25,
+        531.5093994140625
+      ]
+    },
+    {
+      "page": 49,
+      "xref": 886,
+      "filename": "image53.jpeg",
+      "y0": 48.37109375,
+      "rect": [
+        133.63385009765625,
+        48.37109375,
+        478.2750244140625,
+        271.5726318359375
+      ]
+    },
+    {
+      "page": 49,
+      "xref": 888,
+      "filename": "image54.jpeg",
+      "y0": 456.5,
+      "rect": [
+        87.08442687988281,
+        456.5,
+        524.91552734375,
+        700.6838989257812
+      ]
+    },
+    {
+      "page": 50,
+      "xref": 904,
+      "filename": "image55.jpeg",
+      "y0": 114.5,
+      "rect": [
+        44.62506103515625,
+        114.5,
+        567.3750610351562,
+        479.557373046875
+      ]
+    },
+    {
+      "page": 51,
+      "xref": 920,
+      "filename": "image56.jpeg",
+      "y0": 298.5,
+      "rect": [
+        134.75,
+        298.5,
+        383.875,
+        687.5879516601562
+      ]
+    },
+    {
+      "page": 52,
+      "xref": 934,
+      "filename": "image57.jpeg",
+      "y0": 192.5,
+      "rect": [
+        134.74998474121094,
+        192.5,
+        477.24993896484375,
+        466.89141845703125
+      ]
+    },
+    {
+      "page": 53,
+      "xref": 2150,
+      "filename": "image2.jpeg",
+      "y0": 0.0,
+      "rect": [
+        0.0,
+        0.0,
+        612.0,
+        791.9999389648438
+      ]
+    },
+    {
+      "page": 54,
+      "xref": 952,
+      "filename": "image58.jpeg",
+      "y0": -0.25,
+      "rect": [
+        -1.197880744934082,
+        -0.25,
+        613.2147827148438,
+        310.6863098144531
+      ]
+    },
+    {
+      "page": 54,
+      "xref": 954,
+      "filename": "image59.jpeg",
+      "y0": 517.5,
+      "rect": [
+        134.75,
+        517.5,
+        477.2499694824219,
+        597.177978515625
+      ]
+    },
+    {
+      "page": 55,
+      "xref": 968,
+      "filename": "image60.jpeg",
+      "y0": 321.1734313964844,
+      "rect": [
+        -1.1963685750961304,
+        321.1734313964844,
+        613.0213623046875,
+        440.8088684082031
+      ]
+    },
+    {
+      "page": 56,
+      "xref": 990,
+      "filename": "image61.jpeg",
+      "y0": 101.5,
+      "rect": [
+        134.75,
+        101.5,
+        478.37884521484375,
+        309.5
+      ]
+    },
+    {
+      "page": 56,
+      "xref": 992,
+      "filename": "image62.jpeg",
+      "y0": 420.2698974609375,
+      "rect": [
+        145.10626220703125,
+        420.2698974609375,
+        463.9999694824219,
+        570.6854248046875
+      ]
+    },
+    {
+      "page": 57,
+      "xref": 1007,
+      "filename": "image63.jpeg",
+      "y0": 179.50001525878906,
+      "rect": [
+        134.75,
+        179.50001525878906,
+        477.25,
+        336.61181640625
+      ]
+    },
+    {
+      "page": 57,
+      "xref": 1009,
+      "filename": "image64.jpeg",
+      "y0": 439.5,
+      "rect": [
+        134.75006103515625,
+        439.5,
+        477.25006103515625,
+        621.5
+      ]
+    },
+    {
+      "page": 58,
+      "xref": 1023,
+      "filename": "image65.jpeg",
+      "y0": 309.5000305175781,
+      "rect": [
+        44.6185302734375,
+        309.5000305175781,
+        567.3817138671875,
+        686.5
+      ]
+    },
+    {
+      "page": 59,
+      "xref": 1040,
+      "filename": "image66.jpeg",
+      "y0": 582.5,
+      "rect": [
+        134.75001525878906,
+        582.5,
+        477.25,
+        713.589599609375
+      ]
+    },
+    {
+      "page": 60,
+      "xref": 1056,
+      "filename": "image67.jpeg",
+      "y0": 244.50001525878906,
+      "rect": [
+        133.7300567626953,
+        244.50001525878906,
+        478.26995849609375,
+        400.5
+      ]
+    },
+    {
+      "page": 61,
+      "xref": 1070,
+      "filename": "image68.jpeg",
+      "y0": 49.500030517578125,
+      "rect": [
+        134.75,
+        49.500030517578125,
+        398.2115173339844,
+        180.5933837890625
+      ]
+    },
+    {
+      "page": 61,
+      "xref": 1068,
+      "filename": "image69.jpeg",
+      "y0": 517.5,
+      "rect": [
+        134.74993896484375,
+        517.5,
+        431.5832824707031,
+        686.5
+      ]
+    },
+    {
+      "page": 62,
+      "xref": 1088,
+      "filename": "image70.jpeg",
+      "y0": 114.49999237060547,
+      "rect": [
+        134.75,
+        114.49999237060547,
+        477.2500305175781,
+        219.537353515625
+      ]
+    },
+    {
+      "page": 62,
+      "xref": 1086,
+      "filename": "image71.png",
+      "y0": 387.5,
+      "rect": [
+        133.44627380371094,
+        387.5,
+        478.55377197265625,
+        556.5
+      ]
+    },
+    {
+      "page": 63,
+      "xref": 1100,
+      "filename": "image72.jpeg",
+      "y0": 413.49993896484375,
+      "rect": [
+        44.6248779296875,
+        413.49993896484375,
+        567.3749389648438,
+        569.4999389648438
+      ]
+    },
+    {
+      "page": 64,
+      "xref": 1114,
+      "filename": "image73.jpeg",
+      "y0": 413.5000305175781,
+      "rect": [
+        134.75,
+        413.5000305175781,
+        313.06451416015625,
+        699.5
+      ]
+    },
+    {
+      "page": 65,
+      "xref": 1127,
+      "filename": "image74.jpeg",
+      "y0": 373.3758544921875,
+      "rect": [
+        133.7122802734375,
+        373.3758544921875,
+        478.2877197265625,
+        570.5173950195312
+      ]
+    },
+    {
+      "page": 66,
+      "xref": 1139,
+      "filename": "image75.jpeg",
+      "y0": 127.5,
+      "rect": [
+        134.75,
+        127.5,
+        477.2500305175781,
+        336.708984375
+      ]
+    },
+    {
+      "page": 66,
+      "xref": 1141,
+      "filename": "image76.jpeg",
+      "y0": 569.5,
+      "rect": [
+        134.75006103515625,
+        569.5,
+        477.25006103515625,
+        674.5287475585938
+      ]
+    },
+    {
+      "page": 67,
+      "xref": 1158,
+      "filename": "image77.jpeg",
+      "y0": 530.5,
+      "rect": [
+        134.7501220703125,
+        530.5,
+        477.2501220703125,
+        647.5
+      ]
+    },
+    {
+      "page": 68,
+      "xref": 1177,
+      "filename": "image78.jpeg",
+      "y0": 561.0,
+      "rect": [
+        134.75,
+        561.0,
+        477.2500305175781,
+        734.366455078125
+      ]
+    },
+    {
+      "page": 69,
+      "xref": 1193,
+      "filename": "image79.jpeg",
+      "y0": 75.5,
+      "rect": [
+        134.75,
+        75.5,
+        477.2500305175781,
+        336.70721435546875
+      ]
+    },
+    {
+      "page": 69,
+      "xref": 1195,
+      "filename": "image80.png",
+      "y0": 413.5,
+      "rect": [
+        134.75003051757812,
+        413.5,
+        477.2500305175781,
+        556.5
+      ]
+    },
+    {
+      "page": 70,
+      "xref": 1207,
+      "filename": "image81.jpeg",
+      "y0": 48.34759521484375,
+      "rect": [
+        134.74996948242188,
+        48.34759521484375,
+        477.2499694824219,
+        231.0
+      ]
+    },
+    {
+      "page": 70,
+      "xref": 1209,
+      "filename": "image82.jpeg",
+      "y0": 335.5,
+      "rect": [
+        134.75,
+        335.5,
+        387.125,
+        648.7763061523438
+      ]
+    },
+    {
+      "page": 71,
+      "xref": 1228,
+      "filename": "image83.jpeg",
+      "y0": 66.1595458984375,
+      "rect": [
+        149.7606964111328,
+        66.1595458984375,
+        279.2449035644531,
+        236.22283935546875
+      ]
+    },
+    {
+      "page": 71,
+      "xref": 1230,
+      "filename": "image84.jpeg",
+      "y0": 283.5,
+      "rect": [
+        149.76744079589844,
+        283.5,
+        279.07806396484375,
+        452.5
+      ]
+    },
+    {
+      "page": 72,
+      "xref": 2150,
+      "filename": "image2.jpeg",
+      "y0": 0.0,
+      "rect": [
+        0.0,
+        0.0,
+        612.0,
+        791.9999389648438
+      ]
+    },
+    {
+      "page": 73,
+      "xref": 1249,
+      "filename": "image85.jpeg",
+      "y0": -1.03192138671875,
+      "rect": [
+        -0.75,
+        -1.03192138671875,
+        613.3200073242188,
+        336.8194885253906
+      ]
+    },
+    {
+      "page": 74,
+      "xref": 1267,
+      "filename": "image86.jpeg",
+      "y0": 387.32794189453125,
+      "rect": [
+        134.75,
+        387.32794189453125,
+        477.2499694824219,
+        452.5
+      ]
+    },
+    {
+      "page": 75,
+      "xref": 1285,
+      "filename": "image87.jpeg",
+      "y0": 491.5,
+      "rect": [
+        134.75,
+        491.5,
+        477.2500305175781,
+        687.5455932617188
+      ]
+    },
+    {
+      "page": 76,
+      "xref": 1302,
+      "filename": "image88.png",
+      "y0": 153.49998474121094,
+      "rect": [
+        134.75,
+        153.49998474121094,
+        477.25,
+        336.73748779296875
+      ]
+    },
+    {
+      "page": 76,
+      "xref": 1304,
+      "filename": "image89.jpeg",
+      "y0": 465.5,
+      "rect": [
+        134.75,
+        465.5,
+        478.40216064453125,
+        569.5
+      ]
+    },
+    {
+      "page": 77,
+      "xref": 1323,
+      "filename": "image90.jpeg",
+      "y0": 140.49998474121094,
+      "rect": [
+        146.08001708984375,
+        140.49998474121094,
+        465.9200134277344,
+        322.5
+      ]
+    },
+    {
+      "page": 77,
+      "xref": 1327,
+      "filename": "image91.jpeg",
+      "y0": 520.75,
+      "rect": [
+        161.49996948242188,
+        520.75,
+        450.4999694824219,
+        652.5593872070312
+      ]
+    },
+    {
+      "page": 78,
+      "xref": 1343,
+      "filename": "image92.jpeg",
+      "y0": 335.5,
+      "rect": [
+        44.257080078125,
+        335.5,
+        567.742919921875,
+        479.5306396484375
+      ]
+    },
+    {
+      "page": 79,
+      "xref": 1356,
+      "filename": "image93.jpeg",
+      "y0": 218.5,
+      "rect": [
+        134.75,
+        218.5,
+        477.2500305175781,
+        401.66546630859375
+      ]
+    },
+    {
+      "page": 80,
+      "xref": 1368,
+      "filename": "image94.png",
+      "y0": 127.5,
+      "rect": [
+        133.01344299316406,
+        127.5,
+        478.831298828125,
+        257.5
+      ]
+    },
+    {
+      "page": 80,
+      "xref": 1370,
+      "filename": "image95.jpeg",
+      "y0": 348.5,
+      "rect": [
+        133.7330780029297,
+        348.5,
+        477.25006103515625,
+        504.5
+      ]
+    },
+    {
+      "page": 81,
+      "xref": 1381,
+      "filename": "image96.jpeg",
+      "y0": 179.49998474121094,
+      "rect": [
+        -1.0554769039154053,
+        179.49998474121094,
+        613.2127075195312,
+        349.5762634277344
+      ]
+    },
+    {
+      "page": 82,
+      "xref": 1392,
+      "filename": "image97.jpeg",
+      "y0": 491.5,
+      "rect": [
+        91.0811767578125,
+        491.5,
+        520.918701171875,
+        713.6221313476562
+      ]
+    },
+    {
+      "page": 83,
+      "xref": 1403,
+      "filename": "image98.jpeg",
+      "y0": 296.5,
+      "rect": [
+        133.614501953125,
+        296.5,
+        478.3855285644531,
+        453.62457275390625
+      ]
+    },
+    {
+      "page": 83,
+      "xref": 1407,
+      "filename": "image99.jpeg",
+      "y0": 516.4799194335938,
+      "rect": [
+        133.65972900390625,
+        516.4799194335938,
+        352.18048095703125,
+        694.124267578125
+      ]
+    },
+    {
+      "page": 84,
+      "xref": 1420,
+      "filename": "image100.jpeg",
+      "y0": 491.5,
+      "rect": [
+        134.75003051757812,
+        491.5,
+        477.2500305175781,
+        686.5
+      ]
+    },
+    {
+      "page": 85,
+      "xref": 1432,
+      "filename": "image101.jpeg",
+      "y0": 376.5,
+      "rect": [
+        134.75,
+        376.5,
+        477.25,
+        539.7828979492188
+      ]
+    },
+    {
+      "page": 86,
+      "xref": 1449,
+      "filename": "image102.jpeg",
+      "y0": 49.5,
+      "rect": [
+        133.897705078125,
+        49.5,
+        417.6611328125,
+        231.5
+      ]
+    },
+    {
+      "page": 87,
+      "xref": 1459,
+      "filename": "image103.jpeg",
+      "y0": 0.0,
+      "rect": [
+        -1.1207977533340454,
+        0.0,
+        613.1207885742188,
+        793.1327514648438
+      ]
+    },
+    {
+      "page": 88,
+      "xref": 1467,
+      "filename": "image104.jpeg",
+      "y0": 0.0,
+      "rect": [
+        -1.1324615478515625,
+        0.0,
+        613.2601928710938,
+        348.5000305175781
+      ]
+    },
+    {
+      "page": 89,
+      "xref": 1478,
+      "filename": "image105.jpeg",
+      "y0": 49.50001525878906,
+      "rect": [
+        44.625,
+        49.50001525878906,
+        567.375,
+        282.7631530761719
+      ]
+    },
+    {
+      "page": 89,
+      "xref": 1480,
+      "filename": "image106.jpeg",
+      "y0": 452.5,
+      "rect": [
+        144.96749877929688,
+        452.5,
+        467.0325012207031,
+        570.6289672851562
+      ]
+    },
+    {
+      "page": 90,
+      "xref": 1492,
+      "filename": "image107.jpeg",
+      "y0": 413.5,
+      "rect": [
+        134.75,
+        413.5,
+        477.2499694824219,
+        609.5437622070312
+      ]
+    },
+    {
+      "page": 91,
+      "xref": 1505,
+      "filename": "image108.jpeg",
+      "y0": 335.5,
+      "rect": [
+        134.75003051757812,
+        335.5,
+        477.25,
+        465.7515869140625
+      ]
+    },
+    {
+      "page": 92,
+      "xref": 1518,
+      "filename": "image109.jpeg",
+      "y0": 205.50001525878906,
+      "rect": [
+        144.75,
+        205.50001525878906,
+        466.0498046875,
+        271.88427734375
+      ]
+    },
+    {
+      "page": 92,
+      "xref": 1522,
+      "filename": "image110.jpeg",
+      "y0": 426.5,
+      "rect": [
+        134.75,
+        426.5,
+        358.6785888671875,
+        673.5
+      ]
+    },
+    {
+      "page": 93,
+      "xref": 1537,
+      "filename": "image111.jpeg",
+      "y0": 218.5,
+      "rect": [
+        133.62657165527344,
+        218.5,
+        478.37335205078125,
+        348.5
+      ]
+    },
+    {
+      "page": 93,
+      "xref": 1541,
+      "filename": "image112.jpeg",
+      "y0": 491.5,
+      "rect": [
+        145.5,
+        491.5,
+        359.1000061035156,
+        647.5
+      ]
+    },
+    {
+      "page": 94,
+      "xref": 1554,
+      "filename": "image113.jpeg",
+      "y0": 205.5,
+      "rect": [
+        146.25,
+        205.5,
+        464.25,
+        336.8089904785156
+      ]
+    },
+    {
+      "page": 95,
+      "xref": 1565,
+      "filename": "image114.jpeg",
+      "y0": 49.5,
+      "rect": [
+        134.75,
+        49.5,
+        477.25,
+        206.5469970703125
+      ]
+    },
+    {
+      "page": 95,
+      "xref": 1567,
+      "filename": "image115.jpeg",
+      "y0": 283.5,
+      "rect": [
+        134.75,
+        283.5,
+        477.25,
+        453.7366943359375
+      ]
+    },
+    {
+      "page": 95,
+      "xref": 1571,
+      "filename": "image116.jpeg",
+      "y0": 595.5,
+      "rect": [
+        134.75,
+        595.5,
+        351.0625,
+        687.6093139648438
+      ]
+    },
+    {
+      "page": 96,
+      "xref": 1585,
+      "filename": "image117.png",
+      "y0": 412.25567626953125,
+      "rect": [
+        134.74998474121094,
+        412.25567626953125,
+        477.25,
+        466.74432373046875
+      ]
+    },
+    {
+      "page": 97,
+      "xref": 1600,
+      "filename": "image118.jpeg",
+      "y0": 393.40948486328125,
+      "rect": [
+        149.81857299804688,
+        393.40948486328125,
+        278.9158020019531,
+        562.4094848632812
+      ]
+    },
+    {
+      "page": 98,
+      "xref": 1615,
+      "filename": "image119.jpeg",
+      "y0": 169.5,
+      "rect": [
+        134.74998474121094,
+        169.5,
+        351.0625,
+        452.5000305175781
+      ]
+    },
+    {
+      "page": 99,
+      "xref": 1628,
+      "filename": "image120.jpeg",
+      "y0": 49.50001525878906,
+      "rect": [
+        134.75,
+        49.50001525878906,
+        477.25,
+        180.05780029296875
+      ]
+    },
+    {
+      "page": 99,
+      "xref": 1632,
+      "filename": "image121.jpeg",
+      "y0": 413.5,
+      "rect": [
+        134.75,
+        413.5,
+        478.176025390625,
+        674.6333618164062
+      ]
+    },
+    {
+      "page": 101,
+      "xref": 1665,
+      "filename": "image122.jpeg",
+      "y0": 49.500030517578125,
+      "rect": [
+        134.75,
+        49.500030517578125,
+        477.25,
+        193.59332275390625
+      ]
+    },
+    {
+      "page": 101,
+      "xref": 1667,
+      "filename": "image123.jpeg",
+      "y0": 387.4999694824219,
+      "rect": [
+        134.75,
+        387.4999694824219,
+        349.3125,
+        648.6466064453125
+      ]
+    },
+    {
+      "page": 102,
+      "xref": 1678,
+      "filename": "image124.jpeg",
+      "y0": 114.5,
+      "rect": [
+        133.66827392578125,
+        114.5,
+        478.3316345214844,
+        309.5
+      ]
+    },
+    {
+      "page": 102,
+      "xref": 1680,
+      "filename": "image125.jpeg",
+      "y0": 478.5,
+      "rect": [
+        134.75,
+        478.5,
+        477.25,
+        687.5813598632812
+      ]
+    },
+    {
+      "page": 103,
+      "xref": 1694,
+      "filename": "image126.jpeg",
+      "y0": 218.5,
+      "rect": [
+        134.75,
+        218.5,
+        477.25,
+        466.646240234375
+      ]
+    },
+    {
+      "page": 104,
+      "xref": 2150,
+      "filename": "image2.jpeg",
+      "y0": 0.0,
+      "rect": [
+        0.0,
+        0.0,
+        612.0,
+        791.9999389648438
+      ]
+    },
+    {
+      "page": 105,
+      "xref": 1712,
+      "filename": "image127.png",
+      "y0": 582.5,
+      "rect": [
+        134.75,
+        582.5,
+        275.86639404296875,
+        712.5
+      ]
+    },
+    {
+      "page": 106,
+      "xref": 1725,
+      "filename": "image128.jpeg",
+      "y0": 153.5,
+      "rect": [
+        134.75,
+        153.5,
+        477.25,
+        361.5
+      ]
+    },
+    {
+      "page": 106,
+      "xref": 1727,
+      "filename": "image129.jpeg",
+      "y0": 387.5,
+      "rect": [
+        134.75,
+        387.5,
+        477.25,
+        635.6339111328125
+      ]
+    },
+    {
+      "page": 107,
+      "xref": 1741,
+      "filename": "image130.jpeg",
+      "y0": 218.5,
+      "rect": [
+        133.9971466064453,
+        218.5,
+        405.87786865234375,
+        660.0
+      ]
+    },
+    {
+      "page": 108,
+      "xref": 1756,
+      "filename": "image131.jpeg",
+      "y0": 49.50001525878906,
+      "rect": [
+        134.75,
+        49.50001525878906,
+        351.0625305175781,
+        271.5867919921875
+      ]
+    },
+    {
+      "page": 108,
+      "xref": 1758,
+      "filename": "image132.png",
+      "y0": 465.5,
+      "rect": [
+        133.63894653320312,
+        465.5,
+        478.3610534667969,
+        660.0
+      ]
+    },
+    {
+      "page": 109,
+      "xref": 1773,
+      "filename": "image133.jpeg",
+      "y0": 610.5,
+      "rect": [
+        134.75,
+        610.5,
+        477.25,
+        661.5580444335938
+      ]
+    },
+    {
+      "page": 110,
+      "xref": 1790,
+      "filename": "image134.jpeg",
+      "y0": 127.49998474121094,
+      "rect": [
+        134.75,
+        127.49998474121094,
+        477.25,
+        284.4434509277344
+      ]
+    },
+    {
+      "page": 111,
+      "xref": 1806,
+      "filename": "image135.jpeg",
+      "y0": 57.750030517578125,
+      "rect": [
+        134.75,
+        57.750030517578125,
+        477.25,
+        140.8062744140625
+      ]
+    },
+    {
+      "page": 111,
+      "xref": 1808,
+      "filename": "image136.jpeg",
+      "y0": 426.5,
+      "rect": [
+        134.75,
+        426.5,
+        478.3768310546875,
+        569.5
+      ]
+    },
+    {
+      "page": 112,
+      "xref": 1823,
+      "filename": "image137.jpeg",
+      "y0": 426.5,
+      "rect": [
+        134.75,
+        426.5,
+        477.25,
+        555.173095703125
+      ]
+    },
+    {
+      "page": 113,
+      "xref": 1837,
+      "filename": "image138.jpeg",
+      "y0": 101.5,
+      "rect": [
+        133.68701171875,
+        101.5,
+        478.3130187988281,
+        231.5
+      ]
+    },
+    {
+      "page": 114,
+      "xref": 2150,
+      "filename": "image2.jpeg",
+      "y0": 0.0,
+      "rect": [
+        0.0,
+        0.0,
+        612.0,
+        791.9999389648438
+      ]
+    },
+    {
+      "page": 115,
+      "xref": 1852,
+      "filename": "image139.jpeg",
+      "y0": 296.7500305175781,
+      "rect": [
+        -0.375,
+        296.7500305175781,
+        612.375,
+        635.3582153320312
+      ]
+    },
+    {
+      "page": 116,
+      "xref": 1864,
+      "filename": "image140.jpeg",
+      "y0": 49.50001525878906,
+      "rect": [
+        133.62002563476562,
+        49.50001525878906,
+        478.7266845703125,
+        244.5
+      ]
+    },
+    {
+      "page": 116,
+      "xref": 1866,
+      "filename": "image141.jpeg",
+      "y0": 374.5,
+      "rect": [
+        133.62002563476562,
+        374.5,
+        478.3800354003906,
+        569.5
+      ]
+    },
+    {
+      "page": 117,
+      "xref": 1881,
+      "filename": "image142.jpeg",
+      "y0": 49.49992370605469,
+      "rect": [
+        134.74993896484375,
+        49.49992370605469,
+        477.2499694824219,
+        244.49993896484375
+      ]
+    },
+    {
+      "page": 117,
+      "xref": 1877,
+      "filename": "image143.jpeg",
+      "y0": 308.5,
+      "rect": [
+        134.74996948242188,
+        308.5,
+        477.2499694824219,
+        387.91485595703125
+      ]
+    },
+    {
+      "page": 117,
+      "xref": 1879,
+      "filename": "image144.jpeg",
+      "y0": 582.5,
+      "rect": [
+        146.25,
+        582.5,
+        465.7500305175781,
+        687.5986938476562
+      ]
+    },
+    {
+      "page": 118,
+      "xref": 1893,
+      "filename": "image145.jpeg",
+      "y0": 231.5,
+      "rect": [
+        134.75001525878906,
+        231.5,
+        357.0,
+        531.6002807617188
+      ]
+    },
+    {
+      "page": 119,
+      "xref": 1905,
+      "filename": "image146.jpeg",
+      "y0": 205.50001525878906,
+      "rect": [
+        134.75003051757812,
+        205.50001525878906,
+        477.25006103515625,
+        414.5987548828125
+      ]
+    },
+    {
+      "page": 119,
+      "xref": 1907,
+      "filename": "image147.jpeg",
+      "y0": 465.5,
+      "rect": [
+        133.65940856933594,
+        465.5,
+        478.3406982421875,
+        660.0
+      ]
+    },
+    {
+      "page": 120,
+      "xref": 1919,
+      "filename": "image148.jpeg",
+      "y0": 464.2860412597656,
+      "rect": [
+        43.39497756958008,
+        464.2860412597656,
+        568.4259033203125,
+        635.7247314453125
+      ]
+    },
+    {
+      "page": 121,
+      "xref": 1934,
+      "filename": "image149.jpeg",
+      "y0": 48.416656494140625,
+      "rect": [
+        133.5694580078125,
+        48.416656494140625,
+        478.4305725097656,
+        180.58331298828125
+      ]
+    },
+    {
+      "page": 121,
+      "xref": 1932,
+      "filename": "image150.jpeg",
+      "y0": 387.5,
+      "rect": [
+        133.5694580078125,
+        387.5,
+        478.4305725097656,
+        582.5
+      ]
+    },
+    {
+      "page": 122,
+      "xref": 1946,
+      "filename": "image151.jpeg",
+      "y0": 114.50001525878906,
+      "rect": [
+        133.62002563476562,
+        114.50001525878906,
+        478.3800354003906,
+        309.5
+      ]
+    },
+    {
+      "page": 122,
+      "xref": 1947,
+      "filename": "image152.jpeg",
+      "y0": 427.7161560058594,
+      "rect": [
+        322.1672058105469,
+        427.7161560058594,
+        499.2829284667969,
+        583.7022705078125
+      ]
+    },
+    {
+      "page": 123,
+      "xref": 1958,
+      "filename": "image153.jpeg",
+      "y0": 152.28164672851562,
+      "rect": [
+        133.54400634765625,
+        152.28164672851562,
+        478.4559326171875,
+        271.52459716796875
+      ]
+    },
+    {
+      "page": 123,
+      "xref": 1960,
+      "filename": "image154.jpeg",
+      "y0": 563.0,
+      "rect": [
+        133.66888427734375,
+        563.0,
+        478.33111572265625,
+        686.5
+      ]
+    },
+    {
+      "page": 125,
+      "xref": 1983,
+      "filename": "image155.jpeg",
+      "y0": 127.49998474121094,
+      "rect": [
+        133.73001098632812,
+        127.49998474121094,
+        478.2698059082031,
+        322.5
+      ]
+    },
+    {
+      "page": 125,
+      "xref": 1985,
+      "filename": "image156.jpeg",
+      "y0": 529.3851928710938,
+      "rect": [
+        134.74993896484375,
+        529.3851928710938,
+        477.24993896484375,
+        686.5
+      ]
+    },
+    {
+      "page": 126,
+      "xref": 1996,
+      "filename": "image157.jpeg",
+      "y0": 270.5,
+      "rect": [
+        144.9502716064453,
+        270.5,
+        467.0498046875,
+        452.5
+      ]
+    },
+    {
+      "page": 126,
+      "xref": 1998,
+      "filename": "image158.jpeg",
+      "y0": 530.5,
+      "rect": [
+        134.75006103515625,
+        530.5,
+        477.25006103515625,
+        661.003662109375
+      ]
+    },
+    {
+      "page": 127,
+      "xref": 2009,
+      "filename": "image159.jpeg",
+      "y0": 283.5,
+      "rect": [
+        133.63131713867188,
+        283.5,
+        478.3686828613281,
+        673.5
+      ]
+    },
+    {
+      "page": 128,
+      "xref": 2022,
+      "filename": "image160.jpeg",
+      "y0": 296.5,
+      "rect": [
+        134.75,
+        296.5,
+        477.25,
+        466.8125
+      ]
+    },
+    {
+      "page": 128,
+      "xref": 2024,
+      "filename": "image161.jpeg",
+      "y0": 581.5,
+      "rect": [
+        134.75,
+        581.5,
+        351.0625,
+        726.5006713867188
+      ]
+    },
+    {
+      "page": 129,
+      "xref": 2040,
+      "filename": "image162.jpeg",
+      "y0": 153.5,
+      "rect": [
+        134.75,
+        153.5,
+        477.25,
+        349.822509765625
+      ]
+    },
+    {
+      "page": 129,
+      "xref": 2041,
+      "filename": "image163.jpeg",
+      "y0": 555.4483032226562,
+      "rect": [
+        133.65516662597656,
+        555.4483032226562,
+        478.3577880859375,
+        685.1724243164062
+      ]
+    },
+    {
+      "page": 130,
+      "xref": 2055,
+      "filename": "image164.jpeg",
+      "y0": 49.49999237060547,
+      "rect": [
+        134.75,
+        49.49999237060547,
+        477.25,
+        141.59796142578125
+      ]
+    },
+    {
+      "page": 130,
+      "xref": 2056,
+      "filename": "image165.jpeg",
+      "y0": 335.5,
+      "rect": [
+        133.43295288085938,
+        335.5,
+        478.56707763671875,
+        426.5
+      ]
+    },
+    {
+      "page": 133,
+      "xref": 2106,
+      "filename": "image166.jpeg",
+      "y0": -1.20819091796875,
+      "rect": [
+        -1.102439045906067,
+        -1.20819091796875,
+        613.4459228515625,
+        793.02783203125
+      ]
+    },
+    {
+      "page": 134,
+      "xref": 2114,
+      "filename": "image167.jpeg",
+      "y0": 0.0,
+      "rect": [
+        0.0,
+        0.0,
+        613.1124877929688,
+        336.55413818359375
+      ]
+    },
+    {
+      "page": 135,
+      "xref": 2124,
+      "filename": "image168.jpeg",
+      "y0": 270.5,
+      "rect": [
+        134.75,
+        270.5,
+        478.34722900390625,
+        465.5
+      ]
+    },
+    {
+      "page": 136,
+      "xref": 2135,
+      "filename": "image169.jpeg",
+      "y0": 205.50001525878906,
+      "rect": [
+        134.75,
+        205.50001525878906,
+        477.25,
+        388.5234375
+      ]
+    },
+    {
+      "page": 136,
+      "xref": 2136,
+      "filename": "image170.jpeg",
+      "y0": 413.5,
+      "rect": [
+        134.75,
+        413.5,
+        477.2500305175781,
+        596.5234375
+      ]
+    }
+  ]
+}
